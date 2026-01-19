@@ -1,0 +1,24 @@
+service: lambda-app
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: ap-south-1
+
+functions:
+  getUsers:
+    handler: handlers/users.getUsers
+    events:
+      - http:
+          path: users
+          method: get
+
+  getOrders:
+    handler: handlers/orders.getOrders
+    events:
+      - http:
+          path: orders
+          method: get
+
+plugins:
+  - serverless-offline
