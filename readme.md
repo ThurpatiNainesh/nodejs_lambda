@@ -18,6 +18,7 @@ npm install -g serverless@3
 
 ```bash
 npm install
+npm install serverless-offline --save-dev
 ```
 
 3. Start the local server:
